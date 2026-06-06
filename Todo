@@ -165,7 +165,7 @@
             function updateTotalTasks() {
                 let total = 0;
                 ["personalTasks", "workTasks", "shoppingTasks", "codingTasks", "healthTasks"].forEach(category => {
-                    total += (localStorage.getItem(category) || "").split("<li>").length - 1;
+                    total += (localStorage.getItem(category) || "").split("<li").length - 1;
                 });
                 document.getElementById("totalTasks").textContent = total;
             }
