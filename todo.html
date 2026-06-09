@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <div class="header">Hello User, You Have <span id="totalTasks">0</span> Tasks</div>
+    <div class="container">
+        <div class="left-container">
+            <div class="task-box personal" onclick="showTasks('personalTasks')">
+                <span>Personal</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/1946/1946429.png" alt="Personal">
+            </div>
+            <div class="task-box work" onclick="showTasks('workTasks')">
+                <span>Work</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/2282/2282263.png" alt="Work">
+            </div>
+            <div class="task-box shopping" onclick="showTasks('shoppingTasks')">
+                <span>Shopping</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Shopping">
+            </div>
+            <div class="task-box coding" onclick="showTasks('codingTasks')">
+                <span>Coding</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/3063/3063176.png" alt="Coding">
+            </div>
+            <div class="task-box health" onclick="showTasks('healthTasks')">
+                <span>Health</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/2784/2784539.png" alt="Health">
+            </div>
+        </div>
+        
+        <div class="right-container" id="tasksDisplay">
+            <h2 id="taskCategory">Tasks (<span id="taskCount">0</span>)</h2>
+            <input type="text" id="taskInput" placeholder="Add a task...">
+            <button onclick="addTask()">Add</button>
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+</html>
